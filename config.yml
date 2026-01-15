@@ -1,0 +1,180 @@
+keymap:
+  - name: Naughie Layout
+    remap:
+      KEY_Z: SHIFT-semicolon
+      SHIFT_L-z: SHIFT_L-apostrophe
+      SHIFT_R-z: SHIFT_R-apostrophe
+      SHIFT_L-SHIFT_R-z: SHIFT_L-3
+
+      KEY_X: semicolon
+      SHIFT_L-x: apostrophe
+      SHIFT_R-x: apostrophe
+      SHIFT_L-SHIFT_R-x: SHIFT_L-7
+
+      KEY_C: KEY_Q
+      SHIFT_L-c: SHIFT_L-q
+      SHIFT_R-c: SHIFT_R-q
+      SHIFT_L-SHIFT_R-c: SHIFT_L-5
+
+      KEY_V: KEY_Y
+      SHIFT_L-v: SHIFT_L-y
+      SHIFT_R-v: SHIFT_R-y
+      SHIFT_L-SHIFT_R-v: equal
+
+      KEY_B: KEY_X
+      SHIFT_L-b: SHIFT_L-x
+      SHIFT_R-b: SHIFT_R-x
+      SHIFT_L-SHIFT_R-b: SHIFT_L-equal
+
+      KEY_N: KEY_B
+      SHIFT_L-n: SHIFT_L-b
+      SHIFT_R-n: SHIFT_R-b
+      SHIFT_L-SHIFT_R-n: minus
+
+      KEY_M: enter
+      SHIFT_L-m: SHIFT_L-minus
+      SHIFT_R-m: SHIFT_R-minus
+      SHIFT_L-SHIFT_R-m: SHIFT_L-enter
+
+      comma: KEY_D
+      SHIFT_L-comma: SHIFT_L-d
+      SHIFT_R-comma: SHIFT_R-d
+      SHIFT_L-SHIFT_R-comma: SHIFT_L-slash
+
+      dot: KEY_C
+      SHIFT_L-dot: SHIFT_L-c
+      SHIFT_R-dot: SHIFT_R-c
+      SHIFT_L-SHIFT_R-dot: SHIFT_L-8
+
+      slash: KEY_V
+      SHIFT_L-slash: SHIFT_L-v
+      SHIFT_R-slash: SHIFT_R-v
+      SHIFT_L-SHIFT_R-slash: SHIFT_L-6
+
+      SHIFT_L-SHIFT_R-a: SHIFT_L-1
+
+      KEY_S: KEY_O
+      SHIFT_L-s: SHIFT_L-o
+      SHIFT_R-s: SHIFT_R-o
+      SHIFT_L-SHIFT_R-s: grave
+
+      KEY_D: KEY_E
+      SHIFT_L-d: SHIFT_L-e
+      SHIFT_R-d: SHIFT_R-e
+      SHIFT_L-SHIFT_R-d: leftbrace
+
+      KEY_F: KEY_U
+      SHIFT_L-f: SHIFT_L-u
+      SHIFT_R-f: SHIFT_R-u
+      SHIFT_L-SHIFT_R-f: SHIFT_L-leftbrace
+
+      KEY_G: KEY_I
+      SHIFT_L-g: SHIFT_L-i
+      SHIFT_R-g: SHIFT_R-i
+      SHIFT_L-SHIFT_R-g: SHIFT_L-9
+
+      KEY_H: KEY_N
+      SHIFT_L-h: SHIFT_L-n
+      SHIFT_R-h: SHIFT_R-n
+      SHIFT_L-SHIFT_R-h: SHIFT_L-0
+
+      KEY_J: KEY_H
+      SHIFT_L-j: SHIFT_L-h
+      SHIFT_R-j: SHIFT_R-h
+      SHIFT_L-SHIFT_R-j: SHIFT_L-rightbrace
+      CTRL-j: backspace
+
+      KEY_K: KEY_J
+      SHIFT_L-k: SHIFT_L-j
+      SHIFT_R-k: SHIFT_R-j
+      SHIFT_L-SHIFT_R-k: rightbrace
+
+      KEY_L: KEY_K
+      SHIFT_L-l: SHIFT_L-k
+      SHIFT_R-l: SHIFT_R-k
+      SHIFT_L-SHIFT_R-l: SHIFT_L-grave
+
+      semicolon: KEY_L
+      SHIFT_L-semicolon: SHIFT_L-l
+      SHIFT_R-semicolon: SHIFT_R-l
+
+      apostrophe: KEY_W
+      SHIFT_L-apostrophe: SHIFT_L-w
+      SHIFT_R-apostrophe: SHIFT_R-w
+
+      KEY_Q: backslash
+      SHIFT_L-q: SHIFT_L-backslash
+      SHIFT_R-q: SHIFT_R-backslash
+      SHIFT_L-SHIFT_R-q: KEY_1
+
+      KEY_W: comma
+      SHIFT_L-w: SHIFT_L-comma
+      SHIFT_R-w: SHIFT_R-comma
+      SHIFT_L-SHIFT_R-w: KEY_2
+
+      KEY_E: dot
+      SHIFT_L-e: SHIFT_L-dot
+      SHIFT_R-e: SHIFT_R-dot
+      SHIFT_L-SHIFT_R-e: KEY_3
+
+      KEY_R: KEY_P
+      SHIFT_L-r: SHIFT_L-p
+      SHIFT_R-r: SHIFT_R-p
+      SHIFT_L-SHIFT_R-r: KEY_4
+
+      KEY_T: KEY_Z
+      SHIFT_L-t: SHIFT_L-z
+      SHIFT_R-t: SHIFT_R-z
+      SHIFT_L-SHIFT_R-t: KEY_5
+
+      KEY_Y: KEY_G
+      SHIFT_L-y: SHIFT_L-g
+      SHIFT_R-y: SHIFT_R-g
+      SHIFT_L-SHIFT_R-y: KEY_6
+
+      KEY_U: KEY_M
+      SHIFT_L-u: SHIFT_L-m
+      SHIFT_R-u: SHIFT_R-m
+      SHIFT_L-SHIFT_R-u: KEY_7
+
+      KEY_I: KEY_S
+      SHIFT_L-i: SHIFT_L-s
+      SHIFT_R-i: SHIFT_R-s
+      SHIFT_L-SHIFT_R-i: KEY_8
+
+      KEY_O: KEY_F
+      SHIFT_L-o: SHIFT_L-f
+      SHIFT_R-o: SHIFT_R-f
+      SHIFT_L-SHIFT_R-o: KEY_9
+
+      KEY_P: KEY_R
+      SHIFT_L-p: SHIFT_L-r
+      SHIFT_R-p: SHIFT_R-r
+      SHIFT_L-SHIFT_R-p: KEY_0
+
+      leftbrace: KEY_T
+      SHIFT_L-leftbrace: SHIFT_L-t
+      SHIFT_R-leftbrace: SHIFT_R-t
+
+      rightbrace: SHIFT_L-4
+      SHIFT_L-rightbrace: SHIFT_L-6
+      SHIFT_R-rightbrace: SHIFT_R-6
+      SHIFT_L-SHIFT_R-rightbrace: SHIFT_L-4
+
+      enter: slash
+      SHIFT_L-enter: esc
+      SHIFT_R-enter: esc
+
+modmap:
+  - name: Super to Henkan
+    remap:
+      SUPER_L:
+        skip_key_event: true
+        # held: KEY_MUHENKAN
+        held: CTRL_L
+        alone: KEY_MUHENKAN
+      SUPER_R:
+        skip_key_event: true
+        # held: KEY_HENKAN
+        held: CTRL_R
+        alone: KEY_HENKAN
